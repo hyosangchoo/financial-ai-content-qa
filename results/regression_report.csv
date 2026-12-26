@@ -1,0 +1,11 @@
+﻿fault_id,fault_type,expected_status,actual_status,regression_result
+FI001,수치 오류,FAIL,FAIL,PASS
+FI002,계산 결과 오류,FAIL,FAIL,PASS
+FI003,부호 오류,FAIL,FAIL,PASS
+FI004,단위 오류,FAIL,FAIL,PASS
+FI005,부호 반전,FAIL,FAIL,PASS
+FI006,수치 누락,REVIEW,REVIEW,PASS
+FI007,수치 충돌,REVIEW,REVIEW,PASS
+FI008,정상 답변,PASS,PASS,PASS
+FI009,정상 단위 변환,PASS,PASS,PASS
+FI010,정상 단위 변환,PASS,PASS,PASS

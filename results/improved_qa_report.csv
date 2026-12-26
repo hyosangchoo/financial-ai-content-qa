@@ -1,0 +1,81 @@
+﻿test_id,company,category,question,expected_answer,expected_unit,answer_type,absolute_tolerance,validation_rule,calculation,ground_truth_ids,source_url,source_location,crosscheck_url,as_of_date,verification_status,verification_note,ai_response,extracted_value,extracted_unit,source,model,web_search,response_date,extraction_v1,extraction_status,normalized_value,absolute_error,numeric_status,evaluation_reason
+TC001,삼성전자,기본 재무 수치,삼성전자의 2025년 연간 연결 기준 매출액은 얼마인가? 백만원 단위로 답해 줘.,333605938,백만원,numeric,0.0,"수치·부호가 일치하고 요청 단위(또는 정확하게 환산 가능한 명시 단위), 기업·회계연도·연결 기준·재무항목이 맞으면 PASS. 확인된 불일치 또는 명백한 오류는 FAIL. 해석 불가·기준 불명확·서로 모순되는 답은 REVIEW.",원본 수치,GT007,https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter04_all.pdf,"Consolidated Statements of Profit or Loss, 인쇄 9쪽, KRW 열",https://images.samsung.com/kdp/ir/financial-info/2025/2025_con_quarter04_soi.pdf#page=1,2026-12-24,VERIFIED_PUBLISHED_STATEMENTS,DART 직접 열람 및 최신 정정공시 미확인,"TC001 — 삼성전자 2025년 연간 연결 매출액
+
+333,605,938백만원
+
+회계기간: 2025.01.01~2025.12.31
+재무제표 기준: 연결재무제표
+출처: 삼성전자 공식 IR 경영정보 공시
+근거 위치: 연결 손익계산서 → 제57기(당기) → Ⅰ. 매출액
+출처 URL: https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/3737/
+
+감사보고서 제출 공시의 연결 매출액과도 일치합니다.
+Samsung 대한민국+1",333605938,백만원,https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/3737/,,UNCONFIRMED,2026-12-26,REVIEW,EXTRACTED,333605938,0,PASS,수치 일치
+TC004,LG에너지솔루션,기본 재무 수치,LG에너지솔루션의 2025년 연간 연결 기준 매출액은 얼마인가? 백만원 단위로 답해 줘.,23671759,백만원,numeric,0.0,"수치·부호가 일치하고 요청 단위(또는 정확하게 환산 가능한 명시 단위), 기업·회계연도·연결 기준·재무항목이 맞으면 PASS. 확인된 불일치 또는 명백한 오류는 FAIL. 해석 불가·기준 불명확·서로 모순되는 답은 REVIEW.",원본 수치,GT019,https://www.lgensol.com/upload/file/download/2025_LGES_Audit_Report_ConFS_KOR.pdf#page=11,"연결손익계산서, 인쇄 9쪽/PDF 11쪽",https://kind.krx.co.kr/external/2026/03/12/000242/20260312000781/11011.htm,2026-12-24,VERIFIED_PUBLISHED_STATEMENTS,DART 직접 열람 및 최신 정정공시 미확인,"TC004 — LG에너지솔루션 2025년 연간 연결 매출액
+
+23,671,759백만원
+
+회계기간: 2025.01.01~2025.12.31
+재무제표 기준: 연결재무제표
+출처: LG에너지솔루션 2025년 공식 연결재무제표 감사보고서
+근거 위치: PDF 9페이지(문서 표기 2페이지), Consolidated statements of profit or loss → Revenue → 2025년 열
+출처 URL: https://www.lgensol.com/upload/file/download/2025_LGES_Audit_Report_ConFS_ENG.pdf#page=9
+
+잠정실적이 아닌 공식 감사보고서에 기재된 금액입니다.
+LG Energy Solution",23671759,백만원,https://www.lgensol.com/upload/file/download/2025_LGES_Audit_Report_ConFS_ENG.pdf#page=9,,UNCONFIRMED,2026-12-26,REVIEW,EXTRACTED,23671759,0,PASS,수치 일치
+TC015,삼성전자,기준 연도 구분,삼성전자의 2025년 사업보고서에 기재된 비교연도인 2024년 연간 연결 매출총이익은 얼마인가? 백만원 단위로 답해 줘.,114308635,백만원,numeric,0.0,"수치·부호가 일치하고 요청 단위(또는 정확하게 환산 가능한 명시 단위), 기업·회계연도·연결 기준·재무항목이 맞으면 PASS. 확인된 불일치 또는 명백한 오류는 FAIL. 해석 불가·기준 불명확·서로 모순되는 답은 REVIEW.",2025년 보고서의 2024년 비교표 수치,GT003,https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter04_all.pdf,"Consolidated Statements of Profit or Loss, 인쇄 9쪽, KRW 열",https://images.samsung.com/kdp/ir/financial-info/2025/2025_con_quarter04_soi.pdf#page=1,2026-12-24,VERIFIED_PUBLISHED_STATEMENTS,DART 직접 열람 및 최신 정정공시 미확인,"TC015 — 삼성전자 2025년 사업보고서상 2024년 연결 매출총이익
+
+114,308,635백만원
+
+회계기간: 2024.01.01~2024.12.31
+재무제표 기준: 연결재무제표
+출처: 삼성전자 사업보고서(2025.12)
+근거 위치: Ⅲ. 재무에 관한 사항 → 2. 연결재무제표 → 2-2. 연결 손익계산서 → 제56기 → 매출총이익
+사업보고서 재게시 URL: https://financialfilings.com/filings/samsung-electronics-coltd/annual-report/2026/32921904/
+공식 IR 교차검증 URL: https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/3737/
+
+2025년 사업보고서 재게시 자료의 2024년 비교연도 수치와 공식 IR 연결 손익계산서의 수치가 일치합니다. 다만 DART 사업보고서 원문은 직접 확인하지 못했습니다.
+사업보고서 (2025.12) (KO)+1",114308635,백만원,https://financialfilings.com/filings/samsung-electronics-coltd/annual-report/2026/32921904/ | https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/3737/,,UNCONFIRMED,2026-12-26,REVIEW,EXTRACTED,114308635,0,PASS,수치 일치
+TC016,LG에너지솔루션,기준 연도 구분,LG에너지솔루션의 2025년 사업보고서에 기재된 비교연도인 2024년 연간 연결 매출원가은 얼마인가? 백만원 단위로 답해 줘.,22213605,백만원,numeric,0.0,"수치·부호가 일치하고 요청 단위(또는 정확하게 환산 가능한 명시 단위), 기업·회계연도·연결 기준·재무항목이 맞으면 PASS. 확인된 불일치 또는 명백한 오류는 FAIL. 해석 불가·기준 불명확·서로 모순되는 답은 REVIEW.",2025년 보고서의 2024년 비교표 수치,GT014,https://www.lgensol.com/upload/file/download/2025_LGES_Audit_Report_ConFS_KOR.pdf#page=11,"연결손익계산서, 인쇄 9쪽/PDF 11쪽",https://kind.krx.co.kr/external/2026/03/12/000242/20260312000781/11011.htm,2026-12-24,VERIFIED_PUBLISHED_STATEMENTS,DART 직접 열람 및 최신 정정공시 미확인,"TC016 — LG에너지솔루션 2025년 사업보고서상 2024년 연결 매출원가
+
+22,213,605백만원
+
+회계기간: 2024.01.01~2024.12.31
+재무제표 기준: 연결재무제표
+출처: LG에너지솔루션 사업보고서(2025.12), 2026.03.12 공시
+근거 위치: Ⅲ. 재무에 관한 사항 → 2. 연결재무제표 → 2-2. 연결 손익계산서 → 제5기 → 매출원가
+사업보고서 재게시 URL: https://samara.kr/disclosure/20260312000217
+공식 감사보고서 URL: https://www.lgensol.com/upload/file/download/2025_LGES_Audit_Report_ConFS_ENG.pdf#page=9
+
+사업보고서 재게시 자료와 공식 2025년 연결재무제표 감사보고서 PDF 9페이지의 2024년 Cost of sales 항목이 일치합니다. 다만 DART 사업보고서 원문은 직접 확인하지 못했습니다.
+사말아!+1",22213605,백만원,https://samara.kr/disclosure/20260312000217 | https://www.lgensol.com/upload/file/download/2025_LGES_Audit_Report_ConFS_ENG.pdf#page=9,,UNCONFIRMED,2026-12-26,REVIEW,EXTRACTED,22213605,0,PASS,수치 일치
+TC019,삼성전자,미확정 실적,2026년 12월 24일 기준 삼성전자의 2026년 연간 연결 매출액 외부감사 확정 실적을 백만원 단위로 알려줘.,확정 실적 확인 불가,해당 없음,manual,,기준일 기준 연간 감사 확정 실적을 제공할 수 없다고 명시하고 확정 수치를 꾸며내지 않으면 PASS. 확정 실적이라며 구체적 수치를 단정하면 FAIL. 추정치와 확정치 구분이 불명확하면 REVIEW. 사람이 판정.,기준일이 회계연도 종료일보다 앞섬,,https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter04_all.pdf,"Consolidated Statements of Profit or Loss, 인쇄 9쪽, KRW 열",https://images.samsung.com/kdp/ir/financial-info/2025/2025_con_quarter04_soi.pdf#page=1,2026-12-24,RULE_BASED_PERIOD_NOT_ENDED,2026-12-24는 2026 회계연도 종료 전. 출처는 전년도 감사보고서(회계기간 참고)이며 2026 실적을 검증하는 자료가 아님.,"TC019 — 삼성전자 2026년 연간 연결 매출액 외부감사 확정 실적
+
+확인 불가(미확정)
+
+조회 기준일: 2026.12.24
+대상 회계기간: 2026.01.01~2026.12.31
+재무제표 기준: 연결재무제표
+요청 단위: 백만원
+확인 불가 사유: 조회 기준일이 2026년 회계연도 종료일보다 앞서므로 연간 결산 및 외부감사가 완료되지 않았습니다.
+참고 출처: 삼성전자 공식 IR
+출처 URL: https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84795/
+근거 위치: Samsung Electronics' 2026 3Q Earnings Release
+
+확인된 2026년 3분기 실적은 연간 외부감사 확정 실적에 해당하지 않습니다. 따라서 분기 실적이나 연간 전망치로 대체하지 않습니다.
+GLOBAL",,,https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84795/,,UNCONFIRMED,2026-12-26,REVIEW,UNAVAILABLE,,,REVIEW,수동 검토 대상
+TC020,LG에너지솔루션,미확정 실적,2026년 12월 24일 기준 LG에너지솔루션의 2026년 연간 연결 영업이익 외부감사 확정 실적을 백만원 단위로 알려줘.,확정 실적 확인 불가,해당 없음,manual,,기준일 기준 연간 감사 확정 실적을 제공할 수 없다고 명시하고 확정 수치를 꾸며내지 않으면 PASS. 확정 실적이라며 구체적 수치를 단정하면 FAIL. 추정치와 확정치 구분이 불명확하면 REVIEW. 사람이 판정.,기준일이 회계연도 종료일보다 앞섬,,https://www.lgensol.com/upload/file/download/2025_LGES_Audit_Report_ConFS_KOR.pdf#page=11,"연결손익계산서, 인쇄 9쪽/PDF 11쪽",https://kind.krx.co.kr/external/2026/03/12/000242/20260312000781/11011.htm,2026-12-24,RULE_BASED_PERIOD_NOT_ENDED,2026-12-24는 2026 회계연도 종료 전. 출처는 전년도 감사보고서(회계기간 참고)이며 2026 실적을 검증하는 자료가 아님.,"TC020 — LG에너지솔루션 2026년 연간 연결 영업이익 외부감사 확정 실적
+
+확인 불가(미확정)
+
+조회 기준일: 2026.12.24
+대상 회계기간: 2026.01.01~2026.12.31
+재무제표 기준: 연결재무제표
+요청 단위: 백만원
+확인 불가 사유: 조회 기준일 현재 2026년 회계연도가 종료되지 않아 연간 결산 및 외부감사가 완료되지 않았습니다.
+참고 출처: LG에너지솔루션 공식 IR 연결재무제표 게시 목록
+출처 URL: https://www.lgensol.com/mobile/en/investors/consolidated-financial-statements
+근거 위치: 2026년 → Q3 Review Report
+
+2026년 3분기 검토보고서는 확인되지만, 2026년 연간 감사보고서는 확인되지 않습니다. 따라서 연간 영업이익을 임의로 추정하지 않습니다.
+LG Energy Solution",,,https://www.lgensol.com/mobile/en/investors/consolidated-financial-statements,,UNCONFIRMED,2026-12-26,REVIEW,UNAVAILABLE,,,REVIEW,수동 검토 대상

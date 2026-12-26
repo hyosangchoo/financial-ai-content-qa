@@ -1,0 +1,11 @@
+﻿fault_id,fault_type,expected_status,actual_status,reason,test_result
+FI001,수치 오류,FAIL,FAIL,수치 불일치,PASS
+FI002,계산 결과 오류,FAIL,FAIL,수치 불일치,PASS
+FI003,부호 오류,FAIL,FAIL,수치 불일치,PASS
+FI004,단위 오류,FAIL,FAIL,수치 불일치,PASS
+FI005,부호 반전,FAIL,FAIL,수치 불일치,PASS
+FI006,수치 누락,REVIEW,REVIEW,수치 추출 실패,PASS
+FI007,수치 충돌,REVIEW,REVIEW,수치 추출 실패,PASS
+FI008,정상 답변,PASS,PASS,수치 일치,PASS
+FI009,정상 단위 변환,PASS,PASS,수치 일치,PASS
+FI010,정상 단위 변환,PASS,PASS,수치 일치,PASS

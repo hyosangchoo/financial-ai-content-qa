@@ -1,0 +1,11 @@
+﻿check_item,result
+공식 재무 데이터 24행,PASS
+테스트 케이스 20행,PASS
+AI 답변 20행,PASS
+원본 데이터 ID 중복 없음,PASS
+테스트 ID 중복 없음,PASS
+AI 답변 ID 중복 없음,PASS
+테스트 ID 일치,PASS
+AI 답변 누락 없음,PASS
+출처 누락 없음,PASS
+모델명 일관성,PASS
